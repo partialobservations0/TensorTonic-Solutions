@@ -6,4 +6,4 @@ def sigmoid(x: list | float) -> np.ndarray | float:
     """
     # Write code here
     x = np.array(x,dtype=float)
-    return 1/(1 + np.exp(-x))
+    return np.reciprocal(np.add(1, np.exp(np.array(-x))))
