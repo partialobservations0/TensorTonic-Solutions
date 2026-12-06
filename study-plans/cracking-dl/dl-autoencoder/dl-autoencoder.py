@@ -17,6 +17,6 @@ def autoencoder(x: list, W_enc: list, b_enc: list, W_dec: list, b_dec: list) -> 
     z_hat = np.dot(W_dec, z) + b_dec
     x_hat = 1.0 / (1.0 + np.exp(-1*z_hat))
 
-    encoded = z.tolist()
-    decoded = x_hat.tolist()
+    encoded = [v for v in z]
+    decoded = [v for v in x_hat]
     return {"encoded": encoded, "decoded": decoded}
