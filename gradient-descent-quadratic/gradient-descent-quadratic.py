@@ -4,6 +4,13 @@ def gradient_descent_quadratic(a: float, b: float, c: float, x0: float, lr: floa
     """
     # Write code here
     # grad: 2ax + b
+    x = float(x0)
+    for _ in range(steps):
+        x = x - lr*(2*a*x + b)
+    return x
+
+
+    
     import numpy as np 
     sol = np.zeros(steps+1,dtype=np.float32)
     sol[0] = x0
